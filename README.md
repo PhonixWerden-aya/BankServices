@@ -3,7 +3,8 @@
 Application web de gestion bancaire réalisée dans le cadre du TP « Paradigmes de programmation ».
 Elle sert de fil conducteur pour illustrer **six paradigmes** (impératif, procédural, orienté objet, fonctionnel, déclaratif, événementiel) dans un même projet cohérent.
 
-> **Démo en ligne :** _à compléter avec le lien Render_
+> > **Démo en ligne :** https://bankservices-vmap.onrender.com
+> _(le serveur gratuit peut mettre ~50 secondes à démarrer au premier accès)_
 
 ## Comptes de démonstration
 
