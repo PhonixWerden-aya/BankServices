@@ -1,0 +1,29 @@
+{
+  "name": "bankservices",
+  "version": "1.0.0",
+  "description": "BankServices - simulateur bancaire pédagogique (paradigmes de programmation)",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix Frontend install && npm --prefix Frontend run build",
+    "start": "node backEnd/server.js",
+    "dev": "node --watch backEnd/server.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "transform": {},
+    "roots": ["<rootDir>/backEnd/tests"]
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.11.5"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}

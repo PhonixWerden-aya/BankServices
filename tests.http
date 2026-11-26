@@ -1,0 +1,57 @@
+@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwicm9sZSI6ImFkbWluIiwiY2xpZW50SWQiOm51bGwsImlhdCI6MTc5NTIwNjYyNCwiZXhwIjoxNzk1MjM1NDI0fQ.OtUDVDOTIKsPLfmbgMQkrNWlgMyX1yEv_kN-zLylLys
+
+### Test Health
+
+
+GET http://localhost:3000/api/sante
+
+
+
+
+### Test Login Admin
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@bankservices.dz",
+  "code": "admin"
+}
+
+
+
+### Test 3 - Profil Admin
+GET http://localhost:3000/api/auth/me
+Authorization: Bearer YOUR_NEW_TOKEN
+
+### Login Admin - Nouveau Token
+POST http://localhost:3000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@bankservices.dz",
+  "code": "admin"
+}
+
+### Test Profil Admin
+GET http://localhost:3000/api/auth/me
+Authorization: Bearer {{token}}
+
+
+### Test 4 - Lister Comptes
+GET http://localhost:3000/api/comptes
+Authorization: Bearer {{token}}
+
+
+### Test 5 - Detail Compte 1005
+GET http://localhost:3000/api/comptes/1005
+Authorization: Bearer {{token}}
+
+### Test 6 - Depot 1000 DA
+POST http://localhost:3000/api/operations/depot
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{
+  "compteId": 1005,
+  "montant": 100000
+}
